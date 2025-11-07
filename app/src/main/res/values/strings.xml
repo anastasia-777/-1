@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Лайфхаки</string>
+    
+    <!-- Login & Register -->
+    <string name="login">Вход</string>
+    <string name="register">Регистрация</string>
+    <string name="username">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="login_button">Войти</string>
+    <string name="register_button">Зарегистрироваться</string>
+    <string name="no_account">Нет аккаунта?</string>
+    <string name="have_account">Уже есть аккаунт?</string>
+    <string name="logout">Выйти</string>
+    
+    <!-- Navigation -->
+    <string name="tip_of_day">Совет дня</string>
+    <string name="checklists">Чек-листы</string>
+    <string name="knowledge_library">Библиотека</string>
+    
+    <!-- Profile -->
+    <string name="profile">Профиль</string>
+    <string name="statistics">Статистика</string>
+    <string name="lifehacks_viewed">Просмотрено лайфхаков</string>
+    <string name="popular_category">Популярная категория</string>
+    
+    <!-- Tip of Day -->
+    <string name="next_tip">Следующий совет</string>
+    <string name="mark_viewed">Отметить просмотренным</string>
+    
+    <!-- Checklists -->
+    <string name="progress">Прогресс</string>
+    <string name="completed">Выполнено</string>
+    
+    <!-- Knowledge Library -->
+    <string name="search">Поиск</string>
+    <string name="all_categories">Все категории</string>
+    
+    <!-- Messages -->
+    <string name="fill_all_fields">Заполните все поля</string>
+    <string name="user_exists">Пользователь уже существует</string>
+    <string name="registration_success">Регистрация успешна</string>
+    <string name="login_failed">Неверный логин или пароль</string>
+    <string name="welcome">Добро пожаловать</string>
+</resources>
